@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/sidebar";
 import Image from "next/image";
 import Link from "next/link";
-import { NotebookPen, Plus } from "lucide-react";
+import { NotebookPen, Plus, Settings } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 
@@ -26,6 +26,11 @@ export function AppSidebar() {
       title: "إضافة مدونة",
       href: "/dashboard/add-blog",
       icon: Plus,
+    },
+    {
+      title: "إعدادات المدونة",
+      href: "/dashboard/settings",
+      icon: Settings,
     },
   ]
   return (
